@@ -1,2 +1,0 @@
-# Senior Center
-# Historical Society
